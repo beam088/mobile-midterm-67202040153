@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-berry: #9f1d35;
+  --color-gold: #f2c14e;
+  --color-cream: #fdf1dc;
+  --color-paper: #fbf8f4;
+  --font-sans: "Sarabun", ui-sans-serif, system-ui, sans-serif;
+}
+
+body { @apply bg-stone-200 text-stone-900; }
+button { cursor: pointer; }
